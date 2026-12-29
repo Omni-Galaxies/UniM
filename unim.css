@@ -18,7 +18,6 @@ sup{font-size:.66em;line-height:0;vertical-align:.5em;margin-left:1px}
 .arch{margin-top:0;max-width:600px}
 .perf{gap:12px 40px;align-items:start}
 .board{max-width:420px;margin-top:8px}.board table{min-width:0}.board th:first-child,.board td:first-child{width:90px}.board td:nth-child(2),.board th:nth-child(2){text-align:left}
-.lic{padding-block:14px 56px}
 @media (max-width:940px){.evals,.stat{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:620px){.num table,.half table,.board table{min-width:0}.num,.half{font-size:15px}.num table,.half table{font-size:15px}.half td,.half th,.num td,.num th{padding-inline:4px}
  .num td:first-child,.dom td:first-child{position:static;min-width:0}.half td:first-child{min-width:0}.board td:first-child{min-width:0}.num td .m{font-size:13px}.key{gap:10px}}
