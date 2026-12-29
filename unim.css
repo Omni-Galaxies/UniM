@@ -1,0 +1,26 @@
+/* rules only the UniM page needs; everything else comes from the shared style.css */
+:root{--e:#cdc3ea;--md:#9a84cf;--h:#5f429b}
+.authors.many{line-height:1.6;max-width:58em}
+.authors.many a{color:var(--ink);text-decoration-color:#b9b5c9}.authors.many a:hover{color:var(--blue)}
+sup{font-size:.66em;line-height:0;vertical-align:.5em;margin-left:1px}
+.aff.many{margin-top:8px;font-size:16px}.aff.many span{white-space:nowrap}
+.venue{font-weight:700;font-size:17px;margin-top:10px}
+.comp th,.comp td{padding-inline:6px}.comp .mods{white-space:normal;min-width:176px;line-height:1.35}
+.comp .ok,.comp .no{font-family:system-ui,sans-serif;font-weight:700}
+.l{text-align:left}.dom th[colspan]:first-child{text-align:center}.dom th,.dom td{padding-inline:6px}.dom td.g,.dom thead th.g{padding-left:24px}
+.stat{align-items:start;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);margin-top:14px}
+.num table,.half table{min-width:0}.num td .m{display:block;line-height:1.2}
+.num td:first-child,.num th:first-child{text-align:center}
+.bars{margin-top:18px}.bars svg{display:block;width:100%;height:auto;font:14px var(--serif);fill:var(--ink)}
+.bars .gr{stroke:#e4e1ee;stroke-dasharray:3 3}.bars .ax{stroke:var(--ink);stroke-width:1.2}.bars .t2{fill:var(--ink2)}.bars .lab{font-size:15px}
+.bars .cap{font-size:16px}.bars .cap{flex-wrap:wrap}.key span{white-space:nowrap}.key{display:flex;gap:14px;font-size:15px;color:var(--ink2)}.key i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px}
+.evals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px;margin-top:20px;align-items:start}
+.evals p{margin-top:8px;font-size:17px;text-wrap:pretty}
+.arch{margin-top:0;max-width:600px}
+.perf{gap:12px 40px;align-items:start}
+.board{max-width:420px;margin-top:8px}.board table{min-width:0}.board th:first-child,.board td:first-child{width:90px}.board td:nth-child(2),.board th:nth-child(2){text-align:left}
+.lic{padding-block:14px 56px}
+@media (max-width:940px){.evals,.stat{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.num table,.half table,.board table{min-width:0}.num,.half{font-size:15px}.num table,.half table{font-size:15px}.half td,.half th,.num td,.num th{padding-inline:4px}
+ .num td:first-child,.dom td:first-child{position:static;min-width:0}.half td:first-child{min-width:0}.board td:first-child{min-width:0}.num td .m{font-size:13px}.key{gap:10px}}
+nav a.logo{color:var(--ink)}
