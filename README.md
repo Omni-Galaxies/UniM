@@ -31,11 +31,11 @@
 
 <p><sup>*</sup>Corresponding author</p>
 
-<a href="https://any2any-mllm.github.io/unim/"><img src="https://img.shields.io/badge/Project-Page-2ea44f"></a>
+<a href="https://Omni-Galaxies.github.io/UniM/"><img src="https://img.shields.io/badge/Project-Page-2ea44f"></a>
 <a href="https://arxiv.org/abs/2603.05075"><img src="https://img.shields.io/badge/arXiv-2603.05075-b31b1b"></a>
 <a href="https://huggingface.co/datasets/yanlinli/UniM"><img src="https://img.shields.io/badge/Dataset-HuggingFace-facc15"></a>
-<a href="https://github.com/liyanlin06/UniM"><img src="https://img.shields.io/badge/Code-GitHub-111111"></a>
-<a href="https://github.com/liyanlin06/UniM"><img src="https://img.shields.io/github/stars/liyanlin06/UniM?label=Stars&color=4f46e5"></a>
+<a href="https://github.com/Omni-Galaxies/UniM"><img src="https://img.shields.io/badge/Code-GitHub-111111"></a>
+<a href="https://github.com/Omni-Galaxies/UniM"><img src="https://img.shields.io/github/stars/Omni-Galaxies/UniM?label=Stars&color=4f46e5"></a>
 <a href="https://arxiv.org/abs/2603.05075"><img src="https://img.shields.io/badge/Venue-CVPR%2026-2563eb"></a>
 
 Official repository for **UniM**, the first **unified any-to-any interleaved multimodal benchmark** for evaluating both multimodal understanding and multimodal generation under a single paradigm.
@@ -43,7 +43,7 @@ Official repository for **UniM**, the first **unified any-to-any interleaved mul
 </div>
 
 
-![UniM Teaser](https://github.com/liyanlin06/UniM/blob/main/assets/teaser.png)
+![UniM Teaser](https://github.com/Omni-Galaxies/UniM/blob/main/assets/teaser.png)
 
 ---
 
@@ -56,10 +56,10 @@ Official repository for **UniM**, the first **unified any-to-any interleaved mul
 - [x] [2023.10.04] 👏👏 Release the checkpoint of NExT-GPT in version [7b_tiva_v0](https://huggingface.co/ChocoWu/nextgpt_7b_tiva_v0).
 -->
 - [x] [2026.09.28] 🚀🚀 Release the code of UniMA.
-- [x] [2026.05.30] 🧩🧩 Please refer to CVPR 2026 [poster](https://github.com/liyanlin06/UniM/blob/main/assets/cvpr2026_unim_poster).
+- [x] [2026.05.30] 🧩🧩 Please refer to CVPR 2026 [poster](https://github.com/Omni-Galaxies/UniM/blob/main/assets/cvpr2026_unim_poster).
 - [x] [2026.05.21] 📢📢 Release the UniM Evaluation Suite scripts. Please refer to detailed `README.md`.
 - [x] [2026.04.18] 🔨🔨 Release the UniM benchmark in Huggingface. Please refer to the [dataset](https://huggingface.co/datasets/yanlinli/UniM).
-- [x] [2026.04.14] 📢📢 UniM paper is accepted by VALSE 2026 as the poster presentation. Please refer to the [poster](https://github.com/liyanlin06/UniM/blob/main/assets/VALSE2026_UniM_poster.png).
+- [x] [2026.04.14] 📢📢 UniM paper is accepted by VALSE 2026 as the poster presentation. Please refer to the [poster](https://github.com/Omni-Galaxies/UniM/blob/main/assets/VALSE2026_UniM_poster.png).
 - [x] [2026.03.05] 👏👏 Release the UniM paper in Arxiv. Please refer to the [paper](https://arxiv.org/abs/2603.05075).
 
 ## 👉 TODO 
@@ -105,7 +105,7 @@ UniM evaluates models along three complementary dimensions:
 For details, please refer to `/evaluation`. We provide detailed instructions and usages of the evaluation suite.
 
 <p align="center">
-  <img src="https://github.com/liyanlin06/UniM/blob/main/assets/eval.png" alt="UniM Evaluation Suite" width="80%">
+  <img src="https://github.com/Omni-Galaxies/UniM/blob/main/assets/eval.png" alt="UniM Evaluation Suite" width="80%">
 </p>
 
 
