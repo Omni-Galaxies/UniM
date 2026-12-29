@@ -1,7 +1,6 @@
 /* rules only the UniM page needs; everything else comes from the shared style.css */
 :root{--e:#cdc3ea;--md:#9a84cf;--h:#5f429b}
 .authors.many{line-height:1.6;max-width:58em}
-.authors.many a{color:var(--ink);text-decoration-color:#b9b5c9}.authors.many a:hover{color:var(--blue)}
 sup{font-size:.66em;line-height:0;vertical-align:.5em;margin-left:1px}
 .aff.many{margin-top:8px;font-size:16px}.aff.many span{white-space:nowrap}
 .venue{font-weight:700;font-size:17px;margin-top:10px}
@@ -23,4 +22,3 @@ sup{font-size:.66em;line-height:0;vertical-align:.5em;margin-left:1px}
 @media (max-width:940px){.evals,.stat{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:620px){.num table,.half table,.board table{min-width:0}.num,.half{font-size:15px}.num table,.half table{font-size:15px}.half td,.half th,.num td,.num th{padding-inline:4px}
  .num td:first-child,.dom td:first-child{position:static;min-width:0}.half td:first-child{min-width:0}.board td:first-child{min-width:0}.num td .m{font-size:13px}.key{gap:10px}}
-nav a.logo{color:var(--ink)}
