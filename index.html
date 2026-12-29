@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark, UniMA, benchmark, interleaved, multimodal learning, omni">
+  <meta name="keywords" content="UniM, UniMA, interleaved multimodal learning, any2any, unified, omni">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark</title>
+
+  <!-- Fonts & CSS (same look-and-feel as Nerfies) -->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <!-- JS (same as Nerfies) -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<!-- Minimal navbar keeping Nerfies styling -->
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+      <a class="navbar-item" href="#top">
+        <span class="icon"><i class="fas fa-home"></i></span>
+      </a>
+      <div class="navbar-item has-dropdown is-hoverable">
+  <a class="navbar-link">Other Works in Any-to-Any Multimodal Learning</a>
+  <div class="navbar-dropdown">
+    <a class="navbar-item" href="https://next-gpt.github.io/">
+      <span><b>NExT-GPT</b> (ICML 2024 Oral)</span>
+    </a>
+    <a class="navbar-item" href="https://any2any-verse.github.io/">
+      <b>Any-to-Any Multimodal Learning</b>
+    </a>
+  </div>
+</div>
+      </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark</h1>
+
+          <!-- Authors -->
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><a href="https://liyanlin06.github.io/"><b>Yanlin Li</b></a><sup>1</sup>,</span>
+            <span class="author-block"><a href="https://guominghui07.github.io/#home"><b>Minghui Guo</b></a><sup>1</sup>,</span>
+            <span class="author-block"><a href="https://openreview.net/profile?id=~Kaiwen_Zhang4"><b>Kaiwen Zhang</b></a><sup>1</sup>,</span>
+            <span class="author-block"><a href="https://openreview.net/profile?id=~Shize_Zhang2"><b>Shize Zhang</b></a><sup>1</sup>,</span>
+            <span class="author-block"><a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=GV94KLUAAAAJ"><b>Yiran Zhao</b></a><sup>1</sup>,</span> <br>
+            <span class="author-block"><a href="https://micky-li-hd.github.io/"><b>Haodong Li</b></a><sup>2</sup>,</span>
+            <span class="author-block"><a href="https://openreview.net/profile?id=~Congyue_Zhou1"><b>Congyue Zhou</b></a><sup>2</sup>,</span>
+            <span class="author-block"><a href="https://openreview.net/profile?id=~Weijie_Zheng3"><b>Weijie Zheng</b></a><sup>3</sup>,</span>
+            <span class="author-block"><a href="https://openreview.net/profile?id=~Yushen_Yan1"><b>Yushen Yan</b></a><sup>2</sup>,</span>
+            <span class="author-block"><a href="https://sqwu.top/"><b>Shengqiong Wu</b></a><sup>1</sup>,</span> <br>
+            <span class="author-block"><a href="https://jiwei0523.github.io/"><b>Wei Ji</b></a><sup>4</sup>,</span>
+            <span class="author-block"><a href="https://www.microsoft.com/en-us/research/people/lecu/"><b>Lei Cui</b></a><sup>5</sup>,</span>
+            <span class="author-block"><a href="https://www.microsoft.com/en-us/research/people/fuwei/"><b>Furu Wei</b></a><sup>5</sup>,</span>
+            <span class="author-block"><a href="https://haofei.vip/"><b>Hao Fei</b></a><sup>1</sup><sup>*</sup>,</span>
+            <span class="author-block"><a href="https://www.comp.nus.edu.sg/~leeml/"><b>Mong-Li Lee</b></a><sup>1</sup>,</span>
+            <span class="author-block"><a href="https://www.comp.nus.edu.sg/~whsu/"><b>Wynne Hsu</b></a><sup>1</sup>,</span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>National University of Singapore,</span>
+            <span class="author-block"><sup>2</sup>South China University of Technology,</span>
+            <span class="author-block"><sup>3</sup>Nanyang Technological University,</span>
+            <span class="author-block"><sup>4</sup>Nanjing University</span>
+            <span class="author-block"><sup>5</sup>Microsoft Research</span>
+          </div>
+          <div class="is-size-5 has-text-weight-bold" style="margin-top: 0.25rem;">(CVPR 2026)</div>
+
+          <!-- Buttons (same style as Nerfies) -->
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Li_UniM_A_Unified_Any-to-Any_Interleaved_Multimodal_Benchmark_CVPR_2026_paper.html" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="ai ai-neurips"></i></span><span>CVPR</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <!-- TODO: replace with real arXiv link -->
+                <a href="https://arxiv.org/abs/2603.05075" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://github.com/Omni-Galaxies/UniM" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <!-- TODO: replace with HF link -->
+                <a href="https://huggingface.co/datasets/yanlinli/UniM" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="far fa-images"></i></span><span>Dataset</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="#bibtex" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-quote-right"></i></span><span>BibTeX</span>
+                </a>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Teaser (image instead of video, same styling block) -->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <!-- TODO: replace with your teaser -->
+      <img src="./static/assets/teaser.png" alt="UniM teaser" style="width:100%; border-radius:8px;">
+      <h2 class="subtitle has-text-centered">UniM overview - the first Unified Any-to-Any Interleaved Multimodal benchmark.</h2>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Introduction -->
+<section class="section" id="intro">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Introduction</h2>
+        <div class="content has-text-justified">
+          <p>
+            In real-world multimodal applications, systems usually need to comprehend arbitrarily combined and interleaved multimodal inputs from users,
+            while also generating outputs in any interleaved multimedia form. This capability defines the goal of any-to-any interleaved multimodal learning
+            under a unified paradigm of understanding and generation, posing new challenges and opportunities for advancing Multimodal Large Language 
+            Models (MLLMs). To foster and benchmark this capability, this paper introduces the <b>UniM</b> benchmark, the first Unified Any-to-Any 
+            Interleaved Multimodal dataset. UniM contains 31K high-quality instances across 30 domains and 7 representative modalities: text, image,
+            audio, video, document, code, and 3D, each requiring multiple intertwined reasoning and generation capabilities. We further introduce 
+            the <b>UniM Evaluation Suite</b>, which assesses models along three dimensions: Semantic Correctness & Generation Quality, Response Structure Integrity, 
+            and Interleaved Coherence. In addition, we propose <b>UniMA</b>, an agentic baseline model equipped with traceable reasoning for
+            structured interleaved generation. Comprehensive experiments demonstrate the difficulty of UniM and highlight key challenges and directions 
+            for advancing unified any-to-any multimodal intelligence.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Comparision -->
+<section class="section" id="task">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">
+          Comparison with existing interleaved benchmarks. 
+        </h2>
+        <div class="content has-text-justified">
+          <p>Inter. Comb.: Interleaved combinations of modalities. Cap. per Instance: Capability per instance. Difficulty Tax.: Difficulty taxonomy.</p>
+          <img src="./static/assets/comparison.png" alt="UniM Comparison" style="width:100%; border-radius:8px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  
+
+<!-- ===== Dataset Statistics -->
+<section class="section" id="stats">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">Dataset Statistics</h2>
+        <div class="content has-text-centered">
+          <!-- TODO: replace with your stats figure -->
+          <img src="./static/assets/stats1.png" alt="Dataset statistics1" style="width:100%; max-width:1000px; border-radius:8px;">
+        </div>
+        <div class="content has-text-centered" style="display: flex; justify-content: center; gap: 20px;">
+          <!-- stats2 图片 -->
+          <img src="./static/assets/stats2.png" alt="Dataset statistics2" style="width:48%; max-width:1000px; border-radius:8px;">
+          <!-- stats3 图片 -->
+          <img src="./static/assets/stats3.png" alt="Dataset statistics3" style="width:48%; max-width:1000px; border-radius:8px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+<!-- ===== Data Construction -->
+<section class="section" id="construction">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">Data Construction</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            <b>Construction pipeline.</b> We first collect a wide range of multimodal data mainly from three sources: curated samples from public datasets, 
+            real-world multimedia content from social media (vlogs, posts), and open resources (forums, websites).
+            Then, we manually design interleaved combinations tailored to different modalities, providing templates for the later construction.
+            During the construction of QA pairs, we design task types and template instances to ensure task diversity and semantic validity.
+            Based on these, GPT-5-mini is employed to generate additional candidate instances for data expansion, so as to simulate more 
+            any-to-any multimodal scenarios that are hard to directly retrieve from the Internet.
+          </p>
+          <p>
+            <b>Quality Control.</b> We adopt a two-phase quality control process. All QA pairs are manually reviewed and revised as needed to ensure 
+            that the modality placeholder tags comply with task specifications and that the content remains logically consistent.
+            Then, an independent checking process is conducted, where reviewers carefully examine each completed sample to 
+            further ensure the reliability and high quality of our dataset.
+          </p>
+        </div>
+
+        <!-- NEW: Data Construction Image -->
+        <div class="content has-text-centered" style="margin-top: 1.25rem;">
+          <!-- TODO: replace with your actual figure filename if different -->
+          <img src="./static/assets/data_construction.png"
+               alt="Data construction pipeline"
+               style="width:100%; max-width:1000px; border-radius:8px;">
+          <p class="has-text-grey is-size-6" style="margin-top: 0.5rem;">
+            Data construction pipeline and quality control overview.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===== UniM Evaluation Suite (image only) -->
+<section class="section" id="logicam">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">UniM Evaluation Suite</h2>
+        <div class="content has-text-centered">
+          <div class="content has-text-justified">
+          <p>
+            <b>Semantic Correctness & Generation Quality. </b>
+            Semantic Correctness (SC) measures how well the generated output semantically aligns with the reference answer.
+            To ensure fair evaluation across modalities with varying instruction-following capabilities, 
+            we convert all modality outputs into comparable caption-like textual representations and employ the LLM-as-a-Judge strategy for measurement. 
+            Generation Quality (GQ) evaluates the perceptual quality and structural coherence of generated content.
+            Accordingly, we design modality-specific no-reference quality assessment methods to ensure unified and comparable quality metrics 
+            across multimodal scenarios. Then, we compose both SC and GQ into Semantic–Quality Coupled Score (SQCS) to reflect the overall performance.
+          </p>
+          <p>
+            <b>Response Structure Integrity. </b>
+            We devise Response Structure Integrity to evaluate whether a model adheres to task-defined structural requirements regarding 
+            modality types and item quantities, regardless of semantic or logical correctness. Technically, we break it down into two branches: 
+            Strict Structure Score (StS) evaluates the strict structural consistency of a model's output.
+            StS requires that the types and quantities of modalities generated in model's response precisely correspond to those in the ground truth.
+            Any missing or redundant modalities, or discrepancies in the number of modality placeholder tags, are explicitly penalized. 
+            Lenient Structure Score (LeS) evaluates the degree of coverage at the modality level.
+            LeS assesses whether the types of modalities generated in model's response are consistent with those in the ground truth.
+          </p>
+          <p>
+            <b>Interleaved Coherence. </b>
+            Interleaved Coherence is designed to evaluate a model’s ability to maintain logical connectivity and 
+            expressive coordination during multimodal integration, measured by Holistic Coherence (HC), which focuses 
+            on cross-modal semantic and structural consistency, and Stylistic Harmony (SH), which evaluates consistency
+            in writing style, tone, and visual aesthetics. We adopt the LLM-as-a-Judge to quantify HC and SH, and ultimately
+            use a composite metric over them: Interleaved Coherence Score (ICS).
+          </p>
+        </div>
+          <img src="./static/assets/eval.png" alt="UniM eval suite overview" style="width:80%; max-width:1000px; border-radius:8px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+<!-- ===== UniMA -->
+<section class="section" id="experiments">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">UniMA</h2>
+        <div class="content has-text-centered">
+          <!-- TODO: replace with your compiled experiments figure -->
+          <img src="./static/assets/unima.png" alt="Experiments summary" style="width:75%; max-width:1000px; border-radius:8px;">
+          <p class="has-text-grey is-size-6" style="margin-top: 0.5rem;">
+            UniMA architecture.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  
+<!-- ===== Performance -->
+<section class="section" id="experiments">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">Performance</h2>
+        <div class="content has-text-centered">
+          <img src="./static/assets/exp1.png" alt="Performance1" style="width:100%; max-width:1000px; border-radius:8px;">
+        </div>
+        <div class="content has-text-centered" style="display: flex; justify-content: center; gap: 20px;">
+          <img src="./static/assets/exp2.png" alt="Performance2" style="width:48%; max-width:1000px; border-radius:8px;">
+          <img src="./static/assets/exp3.png" alt="Performance3" style="width:48%; max-width:1000px; border-radius:8px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== Leaderboard -->
+<section class="section" id="experiments">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">Leaderboard (continuously updated)</h2>
+        <div class="content has-text-centered">
+          <div class="table-container" style="margin-top:20px;">
+            <table class="table is-fullwidth is-striped is-hoverable is-centered">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Model</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-weight:700; color:#d4af37;">🥇</td>
+                  <td><strong>UniMA</strong></td>
+                </tr>
+                <tr>
+                  <td style="font-weight:700; color:#9ca3af;">🥈</td>
+                  <td><strong>MIO</strong></td>
+                </tr>
+                <tr>
+                  <td style="font-weight:700; color:#cd7f32;">🥉</td>
+                  <td><strong>AnyGPT</strong></td>
+                </tr>
+                <tr>
+                  <td style="font-weight:700;">4</td>
+                  <td><strong>NExT-GPT</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  
+
+<!-- ===== BibTeX -->
+<section class="section" id="bibtex">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3 has-text-centered">BibTeX</h2>
+    <pre><code>@article{li2026unim,
+      title={UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark},
+      author={Li, Yanlin and Guo, Minghui and Zhang, Kaiwen and Zhang, Shize and Zhao, Yiran and Li, Haodong and Zhou, Congyue and Zheng, Weijie and Yan, Yushen and Wu, Shengqiong and others},
+      journal={arXiv preprint arXiv:2603.05075},
+      year={2026}
+    }</code></pre>
+  </div>
+</section>
+
+<!-- Footer (keeps Nerfies CC notice) -->
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <!-- If you add your PDF later, update the link below -->
+      <a class="icon-link" href="#">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/Omni-Galaxies/UniM" class="external-link">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This website is licensed under a
+            <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">
+              Creative Commons Attribution-ShareAlike 4.0 International License
+            </a>.
+          </p>
+          <p>
+            Template adapted from <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>.
+            Please remember to remove the analytics code from the header (already removed here).
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
